@@ -42,3 +42,6 @@ The Product Goal is what defines all the work in the product backlog.
 > The Product Goal describes a future state of the product which can serve as a target for the Scrum Team to plan against. The Product Goal is in the Product Backlog. The rest of the Product Backlog emerges to define “what” will fulfill the Product Goal.
 The product goal is (single) long term objective:
 > The Product Goal is the long-term objective for the Scrum Team. They must fulfill (or abandon) one objective before taking on the next
+
+References
+- [Scrum Guide](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf#zoom=100)
