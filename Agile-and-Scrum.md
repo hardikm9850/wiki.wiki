@@ -45,3 +45,4 @@ The product goal is (single) long term objective:
 
 References
 - [Scrum Guide](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf#zoom=100)
+- [SDLC Lifecycle](https://medium.productcoalition.com/a-comprehensive-guide-to-the-software-development-life-cycle-sdlc-15b7892e1d44)
