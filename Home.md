@@ -1,1 +1,6 @@
-Welcome to the wiki wiki!
+# Engineering Practices
+- [SDLC](https://github.com/hardikm9850/wiki/wiki/Software-Development-Life-Cycle-(SDLC))
+- Agile Methodologies
+  - [Scrum](https://github.com/hardikm9850/wiki/wiki/Agile-and-Scrum)
+  - Agile
+  - Kanban
